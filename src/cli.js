@@ -28,7 +28,7 @@ program
       console.log('texto processado com sucesso');
     } catch (erro) {
       console.log('ocorreu um erro no processamento', erro);
-      console.log("")
+      console.log(".")
     }
   })
 
